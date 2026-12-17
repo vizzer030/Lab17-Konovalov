@@ -16,3 +16,4 @@
 Что такого значени нет в массиве
 
 Сумма складывает значение элементов а подсчет просто прибавляет 1 к кадому подходящему элементу
+<img width="390" height="355" alt="result-Konovalov" src="https://github.com/user-attachments/assets/eceb1163-ff01-4ff3-85e6-6e1f8f0ff7ea" />
